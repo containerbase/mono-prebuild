@@ -13,7 +13,7 @@ FROM ghcr.io/containerbase/ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a52
 #--------------------------------------
 # containerbase image
 #--------------------------------------
-FROM ghcr.io/containerbase/base:14.70.6@sha256:af18819e16ff002866e6061a009737238c859f4851e71c5c8e39032dbef846af AS containerbase
+FROM ghcr.io/containerbase/base:14.70.7@sha256:e3360be45e699725b0e8fed152f7f014f1f8c19d54a27f81a632c22000968873 AS containerbase
 
 FROM build-${DISTRO}
 
